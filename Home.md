@@ -6,6 +6,8 @@ Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles Lab
   - [/acall](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ACall)
   - [/asms](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ASMS)
   - [/navi](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/Navi)
+  - [/nearestatm](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/NearestATM)
+  - [/nearestjob](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/NearestJob)
   - Rettungsdienst
     - [/arezept](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ARezept)
     - [/arezeptannehmen](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ARezeptAnnehmen)
