@@ -16,7 +16,7 @@ Auch die Datei für die Blacklist-Gründe befindet sich in dem Addon Ordner. In 
 
 #### `offlineData.json` - Datei
 Wir haben uns bewusst und aus Datensicherheitsgründen dazu entschieden, dass wir alle Daten, die den Spieler betreffen, aus dem Spiel nutzen. Wir greifen nicht auf Webseiten wie zum Beispiel dem [ControlPanel](https://cp.unicacity.de/login) zurück, um Daten zu erhalten. Somit muss der Spieler auch nicht seine Login Daten an uns weitergeben.<br>
-Das dadurch resultierende Hindernis ist jedoch, dass wir Daten nicht direkt zum Spielstart gewährleisten können. Zum Beispiel kann das Geld auf der Bank erst als Modul angezeigt werden, wenn der Wert im Chat aufgetaucht ist (Kontoauszug, Payday, ...). Um dem entgegen zu wirken, Werden folgende Daten ebenfalls in der `offlineData.json` Datei gespeichert, um direkt zum Spielstart verwendbar zu sein.
+Das dadurch resultierende Hindernis ist jedoch, dass wir Daten nicht direkt zum Spielstart gewährleisten können. Zum Beispiel kann das Geld auf der Bank erst als Modul angezeigt werden, wenn der Wert im Chat aufgetaucht ist (Kontoauszug, Payday, ...). Um dem entgegen zu wirken, werden folgende Daten in der `offlineData.json` Datei gespeichert, um direkt zum Spielstart verfügbar zu sein.
 - Geld, das auf der Bank ist
 - Geld, das auf der Hand ist
 - Geld, das beim nächsten Payday als Jobgehalt dazu kommt
