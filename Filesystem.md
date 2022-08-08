@@ -1,6 +1,8 @@
 > Version: [v1.1.0](https://github.com/rettichlp/UnicacityAddon-1.12.2/releases/tag/v1.1.0)
 
 ### FileManager
+Der [FileManager](https://github.com/rettichlp/UnicacityAddon-1.12.2/blob/develop/src/main/java/com/rettichlp/UnicacityAddon/base/io/FileManager.java) sorgt für die Bereitstellung aller Ordner und Dateien. Er ist dafür verantwortlich, nicht existierende Ordner und Dateien zu erstellen und diese dem Addon zur Verfügung zu stellen.
+
 ### Ordner und Dateien
 
 #### `unicacityAddon` - Ordner
