@@ -21,5 +21,6 @@ Das dadurch resultierende Hindernis ist jedoch, dass wir Daten nicht direkt zum 
 - Geld, das auf der Hand ist
 - Geld, das beim nächsten Payday als Jobgehalt dazu kommt
 - Zeit, die seit dem letzten Payday vergangen ist
+
 Diese Daten werden aus dem Spiel ausgelesen und nur in dieser Datei gespeichert. Die Daten werden weder an einen Server gesendet, noch an Dritte weitergegeben.
 > Achtung: Wenn der `unicacityAddon` Ordner und/oder die `offlineData.json` Datei selbstständig an eine weitere Person gesendet wird, erhält diese Person auch den Inhalt der Dateien. Die Weitergabe der Dateien wird abgeraten.
