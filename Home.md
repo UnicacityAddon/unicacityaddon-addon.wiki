@@ -12,7 +12,7 @@ Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles Lab
     - [/reinforcement](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ReinforcementCommand) ✏️
     - [/sharelocation](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ShareLocationCommand) ✏️
     - Bad-Fraktionen
-      - [/asetbl](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ASetBlacklistCommand) ✏️
+      - [/asetbl](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ASetBlacklistCommand)
       - [/schwarzmarktlocations](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/SchwarzmarktLocationsCommand) ✏️
     - Polizei
       - [/asu](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ASUCommand) ✏️
