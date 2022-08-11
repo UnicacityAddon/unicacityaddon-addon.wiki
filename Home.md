@@ -17,7 +17,7 @@ Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles Lab
   - [/einzahlen](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/EinzahlenCommand) ✏️
   - Fraktionen
     - [/reinforcement](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ReinforcementCommand)
-    - [/sharelocation](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ShareLocationCommand) ✏️
+    - [/sharelocation](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ShareLocationCommand)
     - [/afbank](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AFBankCommand) ✏️
     - Bad-Fraktionen
       - [/asetbl](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ASetBlacklistCommand)
