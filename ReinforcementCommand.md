@@ -1,0 +1,46 @@
+> Version: [v1.0.0](https://github.com/rettichlp/UnicacityAddon-1.12.2/releases/tag/v1.0.0) <br>
+> Code: [ReinforcementCommand.java](https://github.com/rettichlp/UnicacityAddon-1.12.2/blob/develop/src/main/java/com/rettichlp/UnicacityAddon/commands/faction/ReinforcementCommand.java)
+
+### Befehl
+`/reinforcement (-d/-r/-rd/-e/-ed/-m/-lb/-da/-ct/-p/-b/-gn)`
+
+- Reinforcement-Typ - Typ des Reinforcements 🪄 
+
+### Funktion
+Der Befehl sendet mittels des Typ-Parameter einen Unterstützungsruf in den `F-Chat` oder `D-Chat`. Mittels eines Typ-Parameters kann dann vor dem Reinforcement ein bestimmter Präfix stehen.
+
+### Reinforcement Typen
+- d ➜ Normaler Reinforcement `D-Chat`
+- r ➜ Rammen! `F-Chat`
+- rd ➜ Rammen! `D-Chat`
+- e ➜ Dringend! `F-Chat`
+- ed ➜ Dringend! `D-Chat`
+- m ➜ Medic benötigt! `D-Chat`
+- lb ➜ Leichenbewachung! `D-Chat`
+- da ➜ Drogenabnahme! `D-Chat`
+- ct ➜ Contract! `F-Chat`
+- p ➜ Plant! `D-Chat`
+- b ➜ Bombe! `F-Chat`
+- gn ➜ Geiselnahme! `F-Chat`
+
+![Reinforcement](https://i.imgur.com/aLGRQgI.png)
+
+### Personalisierung der Nachrichten
+Mittels folgenden Platzhaltern lassen sich in unseren Einstellungen die Nachrichten für den Reinforcement selbst und dessen Annahme verändern.
+Diese Platzhalter werden von dem Addon dann durch die jeweiligen Textstellen ersetzt.
+Für die Farben werden die [Formatierungscodes](https://minecraft.fandom.com/wiki/Formatting_codes) von Minecraft verwendet.
+
+#### Reinforcement
+- %type% ➜ `Reinforcement Typ`
+- %sender% ➜ `Absender des Reinforcement`
+- %navipoint% ➜ `Navipunkt des Reinforcements`
+- %distance% ➜ `Entfernung zum Reinforcement`
+
+#### Positionsmitteilung (sloc)
+- %sender% ➜ `Absender des S-Loc`
+- %x% ➜ `X Koordinate des S-Loc`
+- %y% ➜ `Y Koordinate des S-Loc`
+- %z% ➜ `Z Koordinate des S-Loc`
+
+Beispiel: `&c&l%type% &b%sender% &7- &b%navipoint% &7- &3%distance%m` <br>
+➥ Resultiert in oben gezeigtem Reinforcement
