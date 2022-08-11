@@ -4,6 +4,8 @@
 ### Befehl
 `/sharelocation [Spieler...] (-d)`
 
+Aliases: `sloc`, `shareloc`
+
 - Spieler - Spieler auf dem Server 🪄
 - (-d) - D-Chat Parameter
 
