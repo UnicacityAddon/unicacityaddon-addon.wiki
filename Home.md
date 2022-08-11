@@ -8,12 +8,23 @@ Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles Lab
   - [/navi](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/NaviCommand)
   - [/nearestatm](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/NearestATMCommand)
   - [/nearestjob](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/NearestJobCommand)
+  - [/todo](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/TodoCommand) ✏️
+  - [/abuy](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AbuyCommand) ✏️
+  - [/aequip](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AequipCommand) ✏️
+  - [/abuy](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AbuyCommand) ✏️
+  - [/adropmoney](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ADropMoneyCommand) ✏️
+  - [/reichensteuer](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ReichensteuerCommand) ✏️
+  - [/einzahlen](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/EinzahlenCommand) ✏️
   - Fraktionen
     - [/reinforcement](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ReinforcementCommand) ✏️
     - [/sharelocation](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ShareLocationCommand) ✏️
+    - [/afbank](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AFBankCommand) ✏️
     - Bad-Fraktionen
       - [/asetbl](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ASetBlacklistCommand)
+      - [/modifyblacklist](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ModifyBlacklistCommand)) ✏️
       - [/schwarzmarktlocations](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/SchwarzmarktLocationsCommand) ✏️
+      - [/eigenbedarf](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/EigenbedarfCommand) ✏️
+      - [/gifteigenbedarf](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/GiftEigenbedarfCommand) ✏️
     - Polizei
       - [/asu](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ASUCommand) ✏️
       - [/mw](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ModifyWantedsCommand) ✏️
