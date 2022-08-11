@@ -4,6 +4,8 @@
 ### Befehl
 `/reinforcement (-d/-r/-rd/-e/-ed/-m/-lb/-da/-ct/-p/-b/-gn)`
 
+Aliases: `/callreinforcement`, `/reinf`, `/verstärkung`
+
 - Reinforcement-Typ - Typ des Reinforcements 🪄 
 
 ### Funktion
