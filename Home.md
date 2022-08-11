@@ -22,7 +22,7 @@ Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles Lab
       - [/asetbl](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ASetBlacklistCommand)
       - [/modifyblacklist](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ModifyBlacklistCommand) ✏️
       - [/schwarzmarktlocations](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/SchwarzmarktLocationsCommand) ✏️
-      - [/eigenbedarf](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/EigenbedarfCommand) ✏️
+      - [/eigenbedarf](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/EigenbedarfCommand)
       - [/gifteigenbedarf](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/GiftEigenbedarfCommand) ✏️
     - Polizei
       - [/asu](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ASUCommand) ✏️
