@@ -11,7 +11,6 @@ Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles Lab
   - [/todo](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/TodoCommand) ✏️
   - [/abuy](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AbuyCommand) ✏️
   - [/aequip](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AequipCommand) ✏️
-  - [/abuy](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AbuyCommand) ✏️
   - [/adropmoney](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ADropMoneyCommand) ✏️
   - [/reichensteuer](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ReichensteuerCommand) ✏️
   - [/einzahlen](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/EinzahlenCommand) ✏️
