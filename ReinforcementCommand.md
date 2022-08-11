@@ -20,8 +20,8 @@ Der Befehl sendet mittels des Typ-Parameter einen Unterstützungsruf in den `F-C
 - da ➜ Drogenabnahme! `D-Chat`
 - ct ➜ Contract! `F-Chat`
 - p ➜ Plant! `D-Chat`
-- b ➜ Bombe! `F-Chat`
-- gn ➜ Geiselnahme! `F-Chat`
+- b ➜ Bombe! `D-Chat`
+- gn ➜ Geiselnahme! `D-Chat`
 
 ![Reinforcement](https://i.imgur.com/aLGRQgI.png)
 
@@ -36,11 +36,10 @@ Für die Farben werden die [Formatierungscodes](https://minecraft.fandom.com/wik
 - %navipoint% ➜ `Navipunkt des Reinforcements`
 - %distance% ➜ `Entfernung zum Reinforcement`
 
-#### Positionsmitteilung (sloc)
-- %sender% ➜ `Absender des S-Loc`
-- %x% ➜ `X Koordinate des S-Loc`
-- %y% ➜ `Y Koordinate des S-Loc`
-- %z% ➜ `Z Koordinate des S-Loc`
+#### Annahme des Reinfs
+- %sender% ➜ `Person welche den Reinforcement akzeptiert hat`
+- %target% ➜ `Absender des angenommenen Reinforcement`
+- %distance% ➜ `Entfernung bis zum Reinforcement`
 
 Beispiel: `&c&l%type% &b%sender% &7- &b%navipoint% &7- &3%distance%m` <br>
 ➥ Resultiert in oben gezeigtem Reinforcement
