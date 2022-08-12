@@ -62,7 +62,7 @@ Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles Lab
   - [ATM Info](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ATMInfo) ✏️
   - [ADropHandler](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ADropHandler) ✏️
   - [Commands on Join](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CommandOnJoin) ✏️
-  - [Munitionsanzeige](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AmmunitionScreen) ✏️
+  - [Munitionsanzeige](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AmmunitionScreen)
   - [HotKeys](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/HotKeys) ✏️
   - [Semi-Automatisierung für Jobs](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/SemiAutomatedJobs) ✏️
   - [Verbesserte HQ Nachrichten](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/HQMessages) ✏️
