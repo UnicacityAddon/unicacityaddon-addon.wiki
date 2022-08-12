@@ -26,7 +26,7 @@ Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles Lab
       - [/gifteigenbedarf](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/GiftEigenbedarfCommand)
     - Polizei
       - [/asu](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ASUCommand)
-      - [/mw](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ModifyWantedsCommand) ✏️
+      - [/mw](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ModifyWantedsCommand)
     - Rettungsdienst
       - [/arezept](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ARezeptCommand)
       - [/arezeptannehmen](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ARezeptAnnehmenCommand)
