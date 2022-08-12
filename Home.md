@@ -38,7 +38,7 @@ Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles Lab
   - [Auto-Info](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AutoInfoModule) ✏️
   - [Job-Gehalt](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/JobSalaryModule)
   - [PayDay](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/PayDayModule)
-  - [Bank-Money](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/BankMoneyModule) ✏️
+  - [Bank-Money](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/BankMoneyModule)
   - [Bargeld](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CashMoneyModule) ✏️
   - Fraktionen
     - Bad-Fraktionen
