@@ -42,8 +42,8 @@ Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles Lab
   - [Bargeld](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CashMoneyModule)
   - Fraktionen
     - Bad-Fraktionen
-      - [Plantage Düngen](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/PlantFertilizeModule) ✏️
-      - [Plantage Wässern](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/PlantWaterModule) ✏️
+      - [Plantage Düngen](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/PlantFertilizeModule)
+      - [Plantage Wässern](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/PlantWaterModule)
       - [FBI Hack Countdown](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/FBIHackModule) ✏️
     - Polizei
       - [Service-Count](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ServiceCountModule)
