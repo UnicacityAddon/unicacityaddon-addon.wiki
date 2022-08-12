@@ -12,8 +12,8 @@ Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles Lab
   - [/abuy](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AbuyCommand)
   - [/aequip](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AequipCommand)
   - [/adropmoney](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ADropMoneyCommand) ✏️
-  - [/reichensteuer](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ReichensteuerCommand) ✏️
-  - [/einzahlen](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/EinzahlenCommand) ✏️
+  - [/reichensteuer](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ReichensteuerCommand)
+  - [/einzahlen](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/EinzahlenCommand)
   - Fraktionen
     - [/reinforcement](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ReinforcementCommand)
     - [/sharelocation](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ShareLocationCommand)
