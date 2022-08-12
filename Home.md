@@ -51,3 +51,22 @@ Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles Lab
       - [Service-Count](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ServiceCountModule) ✏️
     - Terroristen
       - [Sprenggürtel-Timer](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ExplosiveBeltModule) ✏️
+
+- Events
+  - [Sortierte Tabliste](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/SortedTablist) ✏️
+  - [Frakicons](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/FactionIcon) ✏️
+  - [Dutyanzeige](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/Dutypoint) ✏️
+  - [Kommscheck](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CommunicationCheck) ✏️
+  - [/car find Route](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CarFindEvent) ✏️
+  - [Screenshot Upload](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ScreenshotUpload) ✏️
+  - [ATM Info](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ATMInfo) ✏️
+  - [ADropHandler](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ADropHandler) ✏️
+  - [Commands on Join](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CommandOnJoin) ✏️
+  - [Munitionsanzeige](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AmmunitionScreen) ✏️
+  - [HotKeys](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/HotKeys) ✏️
+  - [Semi-Automatisierung für Jobs](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/SemiAutomatedJobs) ✏️
+  - [Verbesserte HQ Nachrichten](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/HQMessages) ✏️
+  - Fraktionen
+      - [/fdoor Shortcut](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/FDoorShortcut) ✏️
+      - [Farbige Fraknamen](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ColoredFactionNames) ✏️
+      - [Colored Names](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ColoredBlacklistWantedNames) ✏️
