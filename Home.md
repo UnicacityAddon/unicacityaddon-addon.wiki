@@ -32,3 +32,22 @@ Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles Lab
       - [/arezeptannehmen](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ARezeptAnnehmenCommand)
     - Terroristen
       - [/sprenggürtel](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ExplosiveBeltCommand)
+
+- Module
+  - [Bomben-Timer](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/BombTimerModule) ✏️
+  - [Auto-Info](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AutoInfoModule) ✏️
+  - [Job-Gehalt](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/JobSalaryModule) ✏️
+  - [PayDay](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/PayDayModule) ✏️
+  - [Bank-Money](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/BankMoneyModule) ✏️
+  - [Bargeld](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CashMoneyModule) ✏️
+  - Fraktionen
+    - Bad-Fraktionen
+      - [Plantage Düngen](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/PlantFertilizeModule) ✏️
+      - [Plantage Wässern](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/PlantWaterModule) ✏️
+      - [FBI Hack Countdown](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/FBIHackModule) ✏️
+    - Polizei
+      - [Service-Count](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ServiceCountModule) ✏️
+    - Rettungsdienst
+      - [Service-Count](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ServiceCountModule) ✏️
+    - Terroristen
+      - [Sprenggürtel-Timer](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ExplosiveBeltModule) ✏️
