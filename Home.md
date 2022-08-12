@@ -31,4 +31,4 @@ Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles Lab
       - [/arezept](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ARezeptCommand)
       - [/arezeptannehmen](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ARezeptAnnehmenCommand)
     - Terroristen
-      - [/sprenggürtel](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ExplosiveBeltCommand) ✏️
+      - [/sprenggürtel](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ExplosiveBeltCommand)
