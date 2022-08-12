@@ -50,7 +50,7 @@ Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles Lab
     - Rettungsdienst
       - [Service-Count](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ServiceCountModule)
     - Terroristen
-      - [Sprenggürtel-Timer](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ExplosiveBeltModule) ✏️
+      - [Sprenggürtel-Timer](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ExplosiveBeltModule)
 
 - Events
   - [Sortierte Tabliste](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/SortedTablist) ✏️
