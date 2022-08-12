@@ -8,7 +8,7 @@ Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles Lab
   - [/navi](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/NaviCommand)
   - [/nearestatm](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/NearestATMCommand)
   - [/nearestjob](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/NearestJobCommand)
-  - [/todo](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/TodoCommand) ✏️
+  - [/todo](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/TodoCommand)
   - [/abuy](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AbuyCommand) ✏️
   - [/aequip](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AequipCommand) ✏️
   - [/adropmoney](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ADropMoneyCommand) ✏️
