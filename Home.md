@@ -46,9 +46,9 @@ Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles Lab
       - [Plantage Wässern](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/PlantWaterModule) ✏️
       - [FBI Hack Countdown](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/FBIHackModule) ✏️
     - Polizei
-      - [Service-Count](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ServiceCountModule) ✏️
+      - [Service-Count](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ServiceCountModule)
     - Rettungsdienst
-      - [Service-Count](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ServiceCountModule) ✏️
+      - [Service-Count](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ServiceCountModule)
     - Terroristen
       - [Sprenggürtel-Timer](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ExplosiveBeltModule) ✏️
 
