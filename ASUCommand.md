@@ -10,3 +10,9 @@
 
 ### Funktion
 Der Befehl ist eine Vereinfachung des `/su` Befehls. Statt die Anzahl der WPs und den Grund vollständig selber zu schreiben, muss nur der Grund und der eventuelle Modifikator dafür angegeben werden. Der Grund mit den dazugehören WPs wird dann aus einer lokalen Liste von uns ausgelesenen und eingefügt.
+
+### Modifikatoren
+- -v ➜ Versuchte/r/s `WPs / 2`
+- -b ➜ Beihilfe bei der/dem `-10 WPs`
+- -fsa ➜ Führerscheinabnahme `Anhang an den WP Grund`
+- -wsa ➜ Waffenscheinabnahme `Anhang an den WP Grund`
