@@ -59,8 +59,8 @@ Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles Lab
   - [Kommscheck](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CommunicationCheck)
   - [/car find Route](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CarFindEvent)
   - [Screenshot Upload](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ScreenshotUpload)
-  - [ATM Info](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ATMInfo) ✏️
-  - [Commands on Join](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CommandOnJoin) ✏️
+  - [ATM Info](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ATMInfo)
+  - [Commands on Join](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CommandOnJoin)
   - [Munitionsanzeige](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AmmunitionScreen)
   - [HotKeys](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/HotKeys)
   - [Semi-Automatisierung für Jobs](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/SemiAutomatedJobs)
