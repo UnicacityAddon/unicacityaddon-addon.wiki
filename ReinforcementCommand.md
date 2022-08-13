@@ -42,16 +42,17 @@ Für die Farben werden die [Formatierungscodes](https://minecraft.fandom.com/wik
 - %navipoint% ➜ `Navipunkt des Reinforcements`
 - %distance% ➜ `Entfernung zum Reinforcement`
 
-#### Annahme des Reinfs
+#### Reinforcement Antwort
 - %sender% ➜ `Person welche den Reinforcement akzeptiert hat`
 - %target% ➜ `Absender des angenommenen Reinforcement`
 - %distance% ➜ `Entfernung bis zum Reinforcement`
 
-Beispiel (oben gezeigter Reinforcement):
+#### Vorlage
+Oben gezeigter Reinforcement:
 ```
 &c&l%type% &b%sender% &7- &b%navipoint% &7- &3%distance%m
 ```
-Beispiel UCUtils:
+UCUtils:
 ```
 Reinforcement:
 &c%type% &2%sender% &abenötigt Unterstützung in der Nähe von %navipoint%! (%distance% Meter entfernt)
