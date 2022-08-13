@@ -3,5 +3,8 @@
 
 ### Funktion
 Wenn aktiviert wird hinter den Spielernamen ein Grüner Punkt angezeigt sollten sich Staatler oder News Member im Dienst befinden.
+
+### Einstellung
+Die Farbe kannst du in den Addon Einstellungen anpassen.
 <br><br>
 ![Dutypoint](https://i.imgur.com/0Y8O2zA.png)
