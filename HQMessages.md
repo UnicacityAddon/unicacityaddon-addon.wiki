@@ -11,3 +11,5 @@ Trotz dessen bleiben sämtliche Informationen aus diesen erhalten und schnell ei
 - Jail Nachricht
 - Wanted-Vergabe Nachricht
 - Ticket Nachricht
+<br><br>
+![HQ Nachricht](https://i.imgur.com/rDMQu5A.png)
