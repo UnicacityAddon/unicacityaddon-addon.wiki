@@ -3,6 +3,7 @@
 
 ### Funktion
 Die Namen von Spielern mit Contract / einer Blacklist oder Wantedpunkten werden verschiedenfarbig hervorgehoben.
+Dies muss in den Einstellungen aktiviert werden.
 
 ### Farben
 - Blacklist: Dunkelroter Name
