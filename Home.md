@@ -67,7 +67,7 @@ Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles Lab
   - Fraktionen
       - [/fdoor Shortcut](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/FDoorShortcut)
       - [Farbige Fraknamen](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ColoredFactionNames)
-      - [Colored Names](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ColoredBlacklistWantedNames) ✏️
+      - [Colored Names](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ColoredBlacklistWantedNames)
     - Polizei
       - [Verbesserte HQ Nachrichten](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/HQMessages)
     - FBI
