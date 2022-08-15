@@ -19,17 +19,17 @@ Die Datei ist im JSON Format. Das Schema ist folgendes:
 {
     "blacklistEntryList": [
         {
-            "reason": "Blacklist Grund 1",
+            "reason": "Blacklist-Grund-Eins",
             "kills": 10,
             "price": 1000
         },
         {
-            "reason": "Blacklist Grund 2",
+            "reason": "Blacklist-Grund-Zwei",
             "kills": 20,
             "price": 2000
         },
         {
-            "reason": "Blacklist Grund 3",
+            "reason": "Blacklist-Grund-Drei",
             "kills": 30,
             "price": 3000
         }
