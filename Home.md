@@ -17,6 +17,7 @@ Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles Lab
   - [/checkactivemembers](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ChecKActiveMembersCommand)
   - [/calculate](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CalculateCommand)
   - [/countdown](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CountdownCommand)
+  - [/syncplayerdata](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/SyncPlayerDataCommand)
   - Fraktionen
     - [/reinforcement](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ReinforcementCommand)
     - [/sharelocation](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ShareLocationCommand)
