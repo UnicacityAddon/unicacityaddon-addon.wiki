@@ -1,5 +1,5 @@
 > Version: [v1.0.0](https://github.com/rettichlp/UnicacityAddon-1.12.2/releases/tag/v1.0.0) <br>
-> Code: [ARezeptGiveCommand.java](https://github.com/rettichlp/UnicacityAddon-1.12.2/blob/main/src/main/java/com/rettichlp/UnicacityAddon/commands/faction/rettungsdienst/ARezeptGiveCommand.java)
+> Code: [ARezeptCommand.java](https://github.com/rettichlp/UnicacityAddon-1.12.2/blob/develop/src/main/java/com/rettichlp/UnicacityAddon/commands/faction/rettungsdienst/ARezeptCommand.java)
 
 ### Befehl
 `/arezept [Spieler] [Medikament] [Anzahl]`
