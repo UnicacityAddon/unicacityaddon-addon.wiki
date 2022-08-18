@@ -70,6 +70,9 @@ Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles Lab
   - [Munitionsanzeige](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AmmunitionScreen)
   - [HotKeys](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/HotKeys)
   - [Semi-Automatisierung für Jobs](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/SemiAutomatedJobs)
+  - [Mieter](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/HouseRenterEventHandler)
+  - [Revive/Despawn](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ReviveEventHandler)
+  - [CheckKFZ](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CheckKFZEventHandler)
   - Fraktionen
       - [/fdoor Shortcut](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/FDoorShortcut)
       - [Farbige Fraknamen](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ColoredFactionNames)
