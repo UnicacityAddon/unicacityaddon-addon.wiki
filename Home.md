@@ -3,33 +3,46 @@ Das UnicacityAddon ist eine Modifikation für UnicaCity, die spezialisierte und 
 Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles LabyMod Addon steht noch aus.
 
 - Commands
+  - [/abuy](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AbuyCommand)
   - [/acall](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ACallCommand)
+  - [/adropmoney](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ADropMoneyCommand)
+  - [/aequip](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AequipCommand)
+  - [/aktien](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AktienCommand)✏️
   - [/asms](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ASMSCommand)
+  - [/capture](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CaptureCommand)✏️
+  - [/calculate](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CalculateCommand)
+  - [/checkactivemembers](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ChecKActiveMembersCommand)
+  - [/clock](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ClockCommand)✏️
+  - [/countdown](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CountdownCommand)
+  - [/einzahlen](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/EinzahlenCommand)
+  - [/geknebelt](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/GeknebeltCommand)✏️
   - [/navi](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/NaviCommand)
   - [/nearestatm](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/NearestATMCommand)
   - [/nearestjob](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/NearestJobCommand)
-  - [/todo](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/TodoCommand)
-  - [/abuy](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AbuyCommand)
-  - [/aequip](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AequipCommand)
-  - [/adropmoney](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ADropMoneyCommand)
-  - [/reichensteuer](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ReichensteuerCommand)
-  - [/einzahlen](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/EinzahlenCommand)
-  - [/checkactivemembers](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ChecKActiveMembersCommand)
-  - [/calculate](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CalculateCommand)
-  - [/countdown](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CountdownCommand)
-  - [/syncplayerdata](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/SyncPlayerDataCommand)
+  - [/punish](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/PunishCommand)✏️
+  - [/reichensteuer](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ReichensteuerCommand)✏️
   - [/screen](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ScreenCommand)
+  - [/shutdownfriedhof](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ShutDownFriedhofCommand)✏️
+  - [/shutdownjail](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ShutDownJailCommand)✏️
+  - [/syncplayerdata](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/SyncPlayerDataCommand)
+  - [/todo](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/TodoCommand)✏️
+  - TeamSpeak
+    - [/move](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/MoveCommand)✏️
+    - [/movehere](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/MoveHereCommand)✏️
+    - [/moveto](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/MoveToCommand)✏️
+    - [/tsfind](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/TSFindCommand)✏️
+    - [/tsjoin](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/TSJoinCommand)✏️
   - Fraktionen
+    - [/afbank](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AFBankCommand)
     - [/reinforcement](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ReinforcementCommand)
     - [/sharelocation](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ShareLocationCommand)
-    - [/afbank](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AFBankCommand)
     - Bad-Fraktionen
       - [/asetbl](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ASetBlacklistCommand)
       - [/blacklistinfo](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/BlacklistInfoCommand)
-      - [/modifyblacklist](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ModifyBlacklistCommand)
-      - [/schwarzmarktlocations](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/SchwarzmarktLocationsCommand)
       - [/eigenbedarf](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/EigenbedarfCommand)
       - [/gifteigenbedarf](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/GiftEigenbedarfCommand)
+      - [/modifyblacklist](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ModifyBlacklistCommand)
+      - [/schwarzmarktlocations](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/SchwarzmarktLocationsCommand)
     - Polizei
       - [/asu](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ASUCommand)
       - [/mw](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ModifyWantedsCommand)
@@ -40,12 +53,13 @@ Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles Lab
       - [/sprenggürtel](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ExplosiveBeltCommand)
 
 - Module
-  - [Bomben-Timer](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/BombTimerModule)
   - [Auto-Info](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AutoInfoModule)
-  - [Job-Gehalt](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/JobSalaryModule)
-  - [PayDay](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/PayDayModule)
   - [Bank-Money](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/BankMoneyModule)
   - [Bargeld](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CashMoneyModule)
+  - [Bomben-Timer](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/BombTimerModule)
+  - [Herzen](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/HearthAmountModule)✏️
+  - [Job-Gehalt](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/JobSalaryModule)
+  - [PayDay](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/PayDayModule)
   - Fraktionen
     - Bad-Fraktionen
       - [Plantage Düngen](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/PlantFertilizeModule)
@@ -59,25 +73,35 @@ Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles Lab
       - [Sprenggürtel-Timer](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ExplosiveBeltModule)
 
 - Events
-  - [Sortierte Tabliste](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/SortedTablist)
-  - [Frakicons](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/FactionIcon)
-  - [Dutyanzeige](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/Dutypoint)
-  - [Kommscheck](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CommunicationCheck)
   - [/car find Route](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CarFindEvent)
-  - [Screenshot Upload](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ScreenshotUpload)
   - [ATM Info](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ATMInfo)
-  - [Commands on Join](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CommandOnJoin)
-  - [Munitionsanzeige](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AmmunitionScreen)
-  - [HotKeys](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/HotKeys)
-  - [Semi-Automatisierung für Jobs](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/SemiAutomatedJobs)
-  - [Mieter](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/HouseRenterEventHandler)
-  - [Revive/Despawn](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ReviveEventHandler)
   - [CheckKFZ](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CheckKFZEventHandler)
+  - [Commands on Join](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CommandOnJoin)
+  - [Dutyanzeige](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/Dutypoint)
+  - [Frakicons](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/FactionIcon)
+  - [HotKeys](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/HotKeys)
+  - [Karma Nachricht](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/KarmaMessageEventHandler)✏️
+  - [Kommscheck](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CommunicationCheck)
+  - [Mieter](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/HouseRenterEventHandler)
+  - [Munitionsanzeige](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AmmunitionScreen)
+  - [Revive/Despawn](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ReviveEventHandler)
+  - [Screenshot Upload](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ScreenshotUpload)
+  - [Semi-Automatisierung für Jobs](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/SemiAutomatedJobs)✏️
+  - [Sortierte Tabliste](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/SortedTablist)
+  - [Stats](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/DeathsKillsEventHandler)
+  - Teamspeak
+      - [Öffi Benachrichtigungen](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/WaitingRoomEventHandler)
   - Fraktionen
       - [/fdoor Shortcut](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/FDoorShortcut)
-      - [Farbige Fraknamen](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ColoredFactionNames)
       - [Colored Names](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ColoredBlacklistWantedNames)
+      - [Farbige Fraknamen](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ColoredFactionNames)✏️
+    - Rettungsdienst
+      - [Notrufsäule](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/EmergencyCallBoxEventHandler)✏️
+      - [Servicecount](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ServiceCountEventHandler)✏️
     - Polizei
+      - [Notrufsäule](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/EmergencyCallBoxEventHandler)✏️
+      - [Servicecount](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ServiceCountEventHandler)✏️
       - [Verbesserte HQ Nachrichten](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/HQMessages)
     - FBI
+      - [Notrufsäule](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/EmergencyCallBoxEventHandler)✏️
       - [Verbesserte HQ Nachrichten](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/HQMessages)
