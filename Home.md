@@ -12,7 +12,7 @@ Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles Lab
   - [/capture](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CaptureCommand)
   - [/calculate](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CalculateCommand)
   - [/checkactivemembers](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ChecKActiveMembersCommand)
-  - [/clock](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ClockCommand
+  - [/clock](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ClockCommand)
   - [/countdown](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CountdownCommand)
   - [/einzahlen](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/EinzahlenCommand)
   - [/geknebelt](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/GeknebeltCommand
