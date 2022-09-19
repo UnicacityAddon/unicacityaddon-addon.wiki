@@ -2,7 +2,8 @@
 > Code: [ADropEventHandler.java](https://github.com/rettichlp/UnicacityAddon-1.12.2/blob/develop/src/main/java/com/rettichlp/UnicacityAddon/events/job/ADropEventHandler.java)<br>
 > Code: [ADropMoneyEventHandler.java](https://github.com/rettichlp/UnicacityAddon-1.12.2/blob/develop/src/main/java/com/rettichlp/UnicacityAddon/events/job/ADropMoneyEventHandler.java)<br>
 > Code: [FishermanEventHandler.java](https://github.com/rettichlp/UnicacityAddon-1.12.2/blob/develop/src/main/java/com/rettichlp/UnicacityAddon/events/job/FishermanEventHandler.java)<br>
-> Code: [InstantDropstoneEventHandler.java](https://github.com/rettichlp/UnicacityAddon-1.12.2/blob/develop/src/main/java/com/rettichlp/UnicacityAddon/events/job/InstantDropstoneEventHandler.java)
+> Code: [InstantDropstoneEventHandler.java](https://github.com/rettichlp/UnicacityAddon-1.12.2/blob/develop/src/main/java/com/rettichlp/UnicacityAddon/events/job/InstantDropstoneEventHandler.java)<br>
+> Code: [HouseSignEventHandler.java](https://github.com/rettichlp/UnicacityAddon-1.12.2/blob/develop/src/main/java/com/rettichlp/UnicacityAddon/events/HouseSignEventHandler.java)
 
 ### Funktion
 #### ADropManager
@@ -17,3 +18,6 @@ Solltest du auf bei dem Hochseefischer über einen Fischschwarm fahren wirft dir
 
 #### /dropstone Automatisierung
 Nachdem du deine Arbeit im Eisenstollen vollendet und all deine Sprengungen vollzogen hast macht unser Addon automatisch `/dropstone` und `/stoproute` für dich. Somit ist automatisch der Job für dich beendet und du kannst dich direkt wieder auf den Weg zum nächsten Job machen.
+
+#### /getwaste und /dropzeitung Automatisierung
+Solltest du den Zeitungsjungen oder Müllmann Job akzeptiert haben, wird je nachdem mit einem Rechtsklick auf ein Hausschild `/getwaste` oder `/dropzeitung` ausgeführt.
