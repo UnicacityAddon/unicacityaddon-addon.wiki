@@ -7,25 +7,25 @@ Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles Lab
   - [/acall](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ACallCommand)
   - [/adropmoney](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ADropMoneyCommand)
   - [/aequip](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AequipCommand)
-  - [/aktien](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AktienCommand)✏️
+  - [/aktien](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AktienCommand)
   - [/asms](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ASMSCommand)
-  - [/capture](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CaptureCommand)✏️
+  - [/capture](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CaptureCommand)
   - [/calculate](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CalculateCommand)
   - [/checkactivemembers](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ChecKActiveMembersCommand)
-  - [/clock](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ClockCommand)✏️
+  - [/clock](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ClockCommand
   - [/countdown](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CountdownCommand)
   - [/einzahlen](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/EinzahlenCommand)
-  - [/geknebelt](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/GeknebeltCommand)✏️
+  - [/geknebelt](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/GeknebeltCommand
   - [/navi](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/NaviCommand)
   - [/nearestatm](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/NearestATMCommand)
   - [/nearestjob](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/NearestJobCommand)
-  - [/punish](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/PunishCommand)✏️
-  - [/reichensteuer](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ReichensteuerCommand)✏️
+  - [/punish](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/PunishCommand)
+  - [/reichensteuer](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ReichensteuerCommand)
   - [/screen](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ScreenCommand)
-  - [/shutdownfriedhof](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ShutDownFriedhofCommand)✏️
-  - [/shutdownjail](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ShutDownJailCommand)✏️
+  - [/shutdownfriedhof](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ShutDownFriedhofCommand)
+  - [/shutdownjail](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ShutDownJailCommand)
   - [/syncplayerdata](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/SyncPlayerDataCommand)
-  - [/todo](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/TodoCommand)✏️
+  - [/todo](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/TodoCommand)
   - TeamSpeak
     - [/move](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/MoveCommand)✏️
     - [/movehere](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/MoveHereCommand)✏️
