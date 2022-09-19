@@ -5,6 +5,9 @@
 Die Namen von Spielern mit Contract / einer Blacklist oder Wantedpunkten werden verschiedenfarbig hervorgehoben.
 Dies muss in den Einstellungen aktiviert werden.
 
+### Einstellungen
+In den Nametag Einstellungen ist die Farbe für `BL` oder `Contract` Spieler auswählbar.
+
 ### Farben
 - Blacklist: Dunkelroter Name
 - Vogelfrei: [V] vor dem Namen
