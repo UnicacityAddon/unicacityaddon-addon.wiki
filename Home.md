@@ -80,13 +80,13 @@ Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles Lab
   - [Dutyanzeige](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/Dutypoint)
   - [Frakicons](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/FactionIcon)
   - [HotKeys](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/HotKeys)
-  - [Karma Nachricht](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/KarmaMessageEventHandler)✏️
+  - [Karma Nachricht](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/KarmaMessageEventHandler)
   - [Kommscheck](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CommunicationCheck)
   - [Mieter](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/HouseRenterEventHandler)
   - [Munitionsanzeige](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AmmunitionScreen)
   - [Revive/Despawn](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ReviveEventHandler)
   - [Screenshot Upload](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ScreenshotUpload)
-  - [Semi-Automatisierung für Jobs](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/SemiAutomatedJobs)✏️
+  - [Semi-Automatisierung für Jobs](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/SemiAutomatedJobs)
   - [Sortierte Tabliste](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/SortedTablist)
   - [Stats](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/DeathsKillsEventHandler)
   - Teamspeak
@@ -94,14 +94,14 @@ Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles Lab
   - Fraktionen
       - [/fdoor Shortcut](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/FDoorShortcut)
       - [Colored Names](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ColoredBlacklistWantedNames)
-      - [Farbige Fraknamen](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ColoredFactionNames)✏️
+      - [Farbige Fraknamen](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ColoredFactionNames)
     - Rettungsdienst
-      - [Notrufsäule](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/EmergencyCallBoxEventHandler)✏️
-      - [Servicecount](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ServiceCountEventHandler)✏️
+      - [Notrufsäule](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/EmergencyCallBoxEventHandler)
+      - [Servicecount](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ServiceCountEventHandler)
     - Polizei
-      - [Notrufsäule](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/EmergencyCallBoxEventHandler)✏️
-      - [Servicecount](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ServiceCountEventHandler)✏️
+      - [Notrufsäule](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/EmergencyCallBoxEventHandler)
+      - [Servicecount](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ServiceCountEventHandler)
       - [Verbesserte HQ Nachrichten](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/HQMessages)
     - FBI
-      - [Notrufsäule](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/EmergencyCallBoxEventHandler)✏️
+      - [Notrufsäule](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/EmergencyCallBoxEventHandler)
       - [Verbesserte HQ Nachrichten](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/HQMessages)
