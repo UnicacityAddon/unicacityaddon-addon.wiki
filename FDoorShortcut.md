@@ -7,4 +7,4 @@ Mittels einem Rechtsklick auf die Blöcke der Fraktionstüre wird `/fdoor` ausge
 ### Betroffene Fraktionen
 - Ballas
 - FBI
-- Triaden
+- le Milieu Hauptquartier
