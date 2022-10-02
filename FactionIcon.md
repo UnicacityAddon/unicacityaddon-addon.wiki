@@ -13,7 +13,7 @@ Wenn aktiviert wird hinter den Spielernamen ein Fraktionsspezifisches Icon geset
 - Westside Ballas ➜ ☠ (Dunkellila)
 - La Cosa Nostra ➜ ⚜ (Dunkeles Aqua)
 - O'Brien Familie ➜ ☘ (Dunkelgrün)
-- Triaden ➜ 是 (Rot)
+- le Milieu ➜ Ⓜ (Türkis)
 - Terroristen ➜ ❇ (Grau)
 - News Agenxy ➜ ✉ (Gelb)
 - Kirche ➜ † (Pink)
