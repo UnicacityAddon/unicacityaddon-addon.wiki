@@ -13,5 +13,7 @@ Wir bieten dir einige HotKeys welche du nutzen kannst um dein Spielgeschehen zu 
 - [Screenshot mit Upload](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ScreenshotUpload)
 - Werbung blockieren
 - Werbung freigeben
+- Joinen in den Öffentlich Channel
+- Reinforcement
 <br><br>
 ![Einstellungen](https://i.imgur.com/K7vvOYi.png)
