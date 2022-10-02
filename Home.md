@@ -15,7 +15,7 @@ Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles Lab
   - [/clock](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ClockCommand)
   - [/coordlist](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CoordlistCommand)✏️
   - [/countdown](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CountdownCommand)
-  - [/dyavol](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/DyavolCommand)✏️
+  - [/dyavol](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/DyavolCommand)
   - [/einzahlen](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/EinzahlenCommand)
   - [/geknebelt](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/GeknebeltCommand)
   - [/navi](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/NaviCommand)
@@ -69,7 +69,7 @@ Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles Lab
   - [Bank-Money](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/BankMoneyModule)
   - [Bargeld](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CashMoneyModule)
   - [Bomben-Timer](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/BombTimerModule)
-  - [Herzen](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/HearthAmountModule)✏️
+  - [Herzen](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/HearthAmountModule)
   - [Job-Gehalt](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/JobSalaryModule)
   - [PayDay](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/PayDayModule)
   - Fraktionen
@@ -91,14 +91,14 @@ Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles Lab
   - [Commands on Join](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CommandOnJoin)
   - [Dutyanzeige](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/Dutypoint)
   - [Frakicons](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/FactionIcon)
-  - [HotKeys](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/HotKeys)✏️
+  - [HotKeys](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/HotKeys)
   - [Karma Nachricht](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/KarmaMessageEventHandler)
   - [Kommscheck](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CommunicationCheck)
   - [Mieter](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/HouseRenterEventHandler)
   - [Munitionsanzeige](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AmmunitionScreen)
   - [Revive/Despawn](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ReviveEventHandler)
   - [Screenshot Upload](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ScreenshotUpload)
-  - [Semi-Automatisierung für Jobs](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/SemiAutomatedJobs)✏️
+  - [Semi-Automatisierung für Jobs](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/SemiAutomatedJobs)
   - [Sortierte Tabliste](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/SortedTablist)
   - [Stats](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/DeathsKillsEventHandler)
   - Teamspeak
