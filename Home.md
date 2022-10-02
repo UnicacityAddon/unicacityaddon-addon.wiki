@@ -13,7 +13,9 @@ Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles Lab
   - [/calculate](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CalculateCommand)
   - [/checkactivemembers](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ChecKActiveMembersCommand)
   - [/clock](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ClockCommand)
+  - [/coordlist](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CoordlistCommand)✏️
   - [/countdown](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CountdownCommand)
+  - [/dyavol](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/DyavolCommand)✏️
   - [/einzahlen](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/EinzahlenCommand)
   - [/geknebelt](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/GeknebeltCommand)
   - [/navi](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/NaviCommand)
@@ -51,6 +53,16 @@ Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles Lab
       - [/arezeptannehmen](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ARezeptAnnehmenCommand)
     - Terroristen
       - [/sprenggürtel](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ExplosiveBeltCommand)
+  - API
+    - [/blacklistreason](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/BlacklistreasonCommand)✏️
+    - [/broadcast](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/BroadcastCommand)✏️
+    - [/houseban](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/HousebanCommand)✏️
+    - [/housebanreason](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/HousebanReasonCommand)✏️
+    - [/navipoint](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/NavipointCommand)✏️
+    - [/playergroup](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/PlayergroupCommand)✏️
+    - [/token](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/TokenCommand)✏️
+    - [/toplist](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ToplistCommand)✏️
+    - [/wantedreason](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/WantedreasonCommand)✏️
 
 - Module
   - [Auto-Info](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AutoInfoModule)
@@ -79,14 +91,14 @@ Das Projekt wurde am 13.07.2022 erstellt. Eine Verifizierung als offizielles Lab
   - [Commands on Join](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CommandOnJoin)
   - [Dutyanzeige](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/Dutypoint)
   - [Frakicons](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/FactionIcon)
-  - [HotKeys](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/HotKeys)
+  - [HotKeys](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/HotKeys)✏️
   - [Karma Nachricht](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/KarmaMessageEventHandler)
   - [Kommscheck](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/CommunicationCheck)
   - [Mieter](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/HouseRenterEventHandler)
   - [Munitionsanzeige](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/AmmunitionScreen)
   - [Revive/Despawn](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ReviveEventHandler)
   - [Screenshot Upload](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/ScreenshotUpload)
-  - [Semi-Automatisierung für Jobs](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/SemiAutomatedJobs)
+  - [Semi-Automatisierung für Jobs](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/SemiAutomatedJobs)✏️
   - [Sortierte Tabliste](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/SortedTablist)
   - [Stats](https://github.com/rettichlp/UnicacityAddon-1.12.2/wiki/DeathsKillsEventHandler)
   - Teamspeak
