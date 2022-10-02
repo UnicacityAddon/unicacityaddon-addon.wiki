@@ -3,7 +3,8 @@
 > Code: [ADropMoneyEventHandler.java](https://github.com/rettichlp/UnicacityAddon-1.12.2/blob/develop/src/main/java/com/rettichlp/UnicacityAddon/events/job/ADropMoneyEventHandler.java)<br>
 > Code: [FishermanEventHandler.java](https://github.com/rettichlp/UnicacityAddon-1.12.2/blob/develop/src/main/java/com/rettichlp/UnicacityAddon/events/job/FishermanEventHandler.java)<br>
 > Code: [InstantDropstoneEventHandler.java](https://github.com/rettichlp/UnicacityAddon-1.12.2/blob/develop/src/main/java/com/rettichlp/UnicacityAddon/events/job/InstantDropstoneEventHandler.java)<br>
-> Code: [HouseSignEventHandler.java](https://github.com/rettichlp/UnicacityAddon-1.12.2/blob/develop/src/main/java/com/rettichlp/UnicacityAddon/events/HouseSignEventHandler.java)
+> Code: [HouseSignEventHandler.java](https://github.com/rettichlp/UnicacityAddon-1.12.2/blob/develop/src/main/java/com/rettichlp/UnicacityAddon/events/HouseSignEventHandler.java)<br>
+> Code: [DropWasteEventHandler.java](https://github.com/rettichlp/UnicacityAddon-1.12.2/blob/develop/src/main/java/com/rettichlp/UnicacityAddon/events/job/DropWasteEventHandler.java)
 
 ### Funktion
 #### ADropManager
@@ -21,3 +22,6 @@ Nachdem du deine Arbeit im Eisenstollen vollendet und all deine Sprengungen voll
 
 #### /getwaste und /dropzeitung Automatisierung
 Solltest du den Zeitungsjungen oder Müllmann Job akzeptiert haben, wird je nachdem mit einem Rechtsklick auf ein Hausschild `/getwaste` oder `/dropzeitung` ausgeführt.
+
+#### /dropwaste Automatisierung
+Solltest du den Müllmann Job akzeptiert haben, wird mit einem einfachen Rechtsklick auf die Müllhaufen `/dropwaste` ausgeführt.
