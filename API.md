@@ -12,16 +12,16 @@ Das von uns generierte Token ist ein Hash aus der UUID des Spielers, einem Secre
 ### Speicherung
 Welche Daten speichern wir?
 
-| Entries        | Fields                                                                                                                                                                          |
-|----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| BlacklistEntry | <li>`reason` Blacklistgrund</li><li>`price` Blacklistpreis</li><li>`kills` Blacklistkillanzahl</li><li>`issuer` UUID des Spielers, der den Blacklistgrund hinzugefügt hat</li>  |
-| HouseBanEntry  | <li>`uuid` UUID des Spielers mit dem hausverbot</li><li>`houseBanReasonList` Liste mit Hausverbotgründen des Spielers</li><li>`startTime` Beginn des Hausverbots</li>           |
-| HouseBanReason | <li>`reason` Hausverbotgrund</li><li>`days` Anzahl der Tage des Hausverbotgrundes</li><li>`issuer` UUID des Spielers, der den Hausverbotgrund hinzugefügt hat</li>              |
-| NaviPointEntry | <li>`name` Name des Navipunktes</li><li>`x` x-Koordinate</li><li>`y` y-Koordinate</li><li>`Z` z-Koordinate</li>                                                                 |
-| PlayerGroup    | <li>`uuid` UUID des Spielers</li>                                                                                                                                               |
-| StatisticEntry | <li>`uuid` UUID des Spielers</li><li>`kills` Anzahl der Kills</li><li>`deaths` Anzahl der Tode</li><li>`revives` Anzahl der Revives</li><li>`services` Anzahl der Services</li> |
-| TokenEntry     | <li>`uuid` UUID des Spielers</li><li>`token` Token des Spielers</li><li>`time` Zeitpunkt der Registrierung</li>                                                                 |
-| WantedEntry    | <li>`reason` Wantedgrund</li><li>`points` Wantedpoints</li><li>`issuer` UUID des Spielers, der den Wantedgrund hinzugefügt hat</li>                                             |
+| Entries        | Fields                                                                                                                                                                                                                            |
+|----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| BlacklistEntry | <li>`reason` Blacklistgrund</li><li>`price` Blacklistpreis</li><li>`kills` Blacklistkillanzahl</li><li>`issuer` UUID des Spielers, der den Blacklistgrund hinzugefügt hat</li>                                                    |
+| HouseBanEntry  | <li>`uuid` UUID des Spielers mit dem hausverbot</li><li>`houseBanReasonList` Liste mit Hausverbotgründen des Spielers</li><li>`startTime` Beginn des Hausverbots</li>                                                             |
+| HouseBanReason | <li>`reason` Hausverbotgrund</li><li>`days` Anzahl der Tage des Hausverbotgrundes</li><li>`issuer` UUID des Spielers, der den Hausverbotgrund hinzugefügt hat</li>                                                                |
+| NaviPointEntry | <li>`name` Name des Navipunktes</li><li>`x` x-Koordinate</li><li>`y` y-Koordinate</li><li>`Z` z-Koordinate</li>                                                                                                                   |
+| PlayerGroup    | <li>`uuid` UUID des Spielers</li>                                                                                                                                                                                                 |
+| StatisticEntry | <li>`uuid` UUID des Spielers</li><li>`kills` Anzahl der Kills</li><li>`deaths` Anzahl der Tode</li><li>`revives` Anzahl der Revives</li><li>`services` Anzahl der Services</li><li>`playTime` Anzahl der PayDays (Spielzeit)</li> |
+| TokenEntry     | <li>`uuid` UUID des Spielers</li><li>`token` Token des Spielers</li><li>`version` Version des Addons</li><li>`time` Zeitpunkt der Registrierung</li>                                                                              |
+| WantedEntry    | <li>`reason` Wantedgrund</li><li>`points` Wantedpoints</li><li>`issuer` UUID des Spielers, der den Wantedgrund hinzugefügt hat</li>                                                                                               |
 
 ### Endpunkte
 Welche Endpunkte stellen wir zur Verfügung?
@@ -75,18 +75,20 @@ Welche Endpunkte stellen wir zur Verfügung?
 | 4   | GET `/player/remove`<br><h5>Parameter:</h5><li>`name`: String</li><li>`group`: String</li> | `ADMIN`    |
 
 #### StatisticController
-| No. | Request                                                                                    | Permission |
-|-----|--------------------------------------------------------------------------------------------|------------|
-| 1   | GET `/player/`                                                                             | `NONE`     |
-| 2   | GET `/player/groups`                                                                       | `NONE`     |
-| 3   | GET `/player/add`<br><h5>Parameter:</h5><li>`name`: String</li><li>`group`: String</li>    | `ADMIN`    |
-| 4   | GET `/player/remove`<br><h5>Parameter:</h5><li>`name`: String</li><li>`group`: String</li> | `ADMIN`    |
+| No. | Request                               | Permission |
+|-----|---------------------------------------|------------|
+| 1   | GET `/statistic/`                     | `NONE`     |
+| 2   | GET `/statistic/addKill`              | `NONE`     |
+| 3   | GET `/statistic/addDeath`             | `NONE`     |
+| 4   | GET `/statistic/addRevive`            | `NONE`     |
+| 5   | GET `/statistic/addService`           | `NONE`     |
+| 6   | GET `/statistic/addPlayTime` `v1.6.0` | `NONE`     |
 
 #### TokenController
-| No. | Request                                                                   | Permission |
-|-----|---------------------------------------------------------------------------|------------|
-| 1   | GET `/create`<br><h5>Parameter:</h5><li>`authToken`: JWT OAuth Token</li> | `NONE`     |
-| 2   | GET `/revoke`                                                             | `NONE`     |
+| No. | Request                                                                                                      | Permission |
+|-----|--------------------------------------------------------------------------------------------------------------|------------|
+| 1   | GET `/create`<br><h5>Parameter:</h5><li>`authToken`: JWT OAuth Token</li><li>`version`: String `v1.6.0`</li> | `NONE`     |
+| 2   | GET `/revoke`                                                                                                | `NONE`     |
 
 #### WantedReasonController
 | No. | Request                                                                                           | Permission     |
